@@ -60,3 +60,16 @@ Analysis of Students' AI adoption, productivity and mental health using Python, 
 - Students who were placed have the highest score of mental wellbeing compared to students who were not placed and students who were doing internship.
 -	Only one male student has a very good mental health. Lot of students (202) have moderate mental health and very few students(16) have poor mental health according to this dataset.
 
+## Dashboard Screenshots
+
+### Education details
+![Education details- Dashboard 1](Education%20details-%20Dashboard%201.png)
+
+### AI Usage
+![AI usage-Dashboard 2](AI%20usage-Dashboard%202.png)
+
+### Mental Health
+![Mental Health-Dashboard 3](Mental%20Health-Dashboard%203.png)
+
+## Project Details
+This project was independently created by me, covering data cleaning, statistical analysis, exploratory data analysis and data visualization.
